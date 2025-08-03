@@ -3,6 +3,8 @@
 *.lo
 *.o
 
+.env
+
 # Compiled Dynamic libraries
 *.so
 
